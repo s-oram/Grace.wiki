@@ -15,7 +15,7 @@ If you'd like to hack on Grace or build it from source:
   * Add a new environment variable named `VSTPluginsX64` and set to your 64bit VST 2.4 plugin directory.
 7. In the Delphi project manager you'll see a list of Delphi projects. Build all projects starting from the top.
 8. Install:
-  * dclDradDropXE2.bpl
+  * dclDragDropXE2.bpl
   * VamLib_Design.bpl
   * AggPasDesXE2.bpl
   * RedFoxDesXE2.bpl
