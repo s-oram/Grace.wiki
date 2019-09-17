@@ -30,7 +30,7 @@ If you'd like to build Grace from source:
 9. Finally build the `Grace.dll` project! Check the "build configurations" for release and debug builds. The configurations named "ForLocal" will output the `Grace.dll` right into your VST plugin folder. Useful when developing and testing changes. The `ReleaseAsFull` configuration will output the `Grace.dll` to the repository `bin` directory. Do this when running the install maker script (Inno Setup).
 10. Run `04 Lucidity Project Teardown.bat` when finished to un-mount the virtual drive at `S:\`.
 
-## Extra Notes for Context
+## Extra Notes
 
 * Grace was renamed from *Lucidity* mid way through development. References to the previous name still remain in some places. 
 * Grace was originally a closed source commercial project. In early 2016 Grace was released as freeware and made open source. The project was organised to fit within my personal development workflow. I've since reduced dependencies and made several changes to make the project more approachable. 
