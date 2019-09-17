@@ -1,7 +1,4 @@
-
-# Build Notes
-
-## Requirements 
+## Build Requirements 
 
 * Delphi XE2 or later
 
